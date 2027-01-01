@@ -1,5 +1,7 @@
 # Laya ONNX Android — System 1 Reflex Engine
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/rookery-labs/laya-onnx-android/badge)](https://scorecard.dev/viewer/?uri=github.com/rookery-labs/laya-onnx-android)
+
 Ultra-low latency (< 40ms) reflex decision engine for **Corvus Browser**, comprising a high-performance native Rust tokenizer, dynamic `[MASK]` injection, temperature-calibrated softmax, and ONNX Runtime Mobile bindings.
 
 ## Features
